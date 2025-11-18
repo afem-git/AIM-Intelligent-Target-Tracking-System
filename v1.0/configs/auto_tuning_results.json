@@ -1,0 +1,24 @@
+{
+  "final_params": [
+    0.8,
+    0.1,
+    0.3
+  ],
+  "detailed_params": {
+    "pan_kp": 0.8,
+    "pan_ki": 0.1,
+    "pan_kd": 0.3,
+    "tilt_kp": 0.8,
+    "tilt_ki": 0.1,
+    "tilt_kd": 0.3
+  },
+  "performance_metrics": {
+    "avg_accuracy": 0.7202406582832335,
+    "avg_stability": 0.03448937237262726,
+    "avg_overshoot": 0.0,
+    "data_points": 50
+  },
+  "tuning_duration": 183.41286540031433,
+  "total_adjustments": 50,
+  "converged": false
+}
